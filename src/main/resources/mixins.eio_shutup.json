@@ -1,0 +1,9 @@
+{
+  "package": "xyz.alphaline.eio_shutup.mixins",
+  "refmap": "mixins.eio_shutup.refmap.json",
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [],
+  "client": ["MixinsDarkSteelController"],
+  "server": []
+}
